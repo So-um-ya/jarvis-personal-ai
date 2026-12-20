@@ -1,0 +1,11 @@
+services:
+  jarvis:
+    build: .
+    image: jarvis-ai:latest
+    restart: unless-stopped
+    # Configuration is read at runtime, so the same image works anywhere.
+    env_file: .env.local
+    environment:
+      NODE_ENV: production
+    ports:
+      - "${PORT:-3000}:3000"

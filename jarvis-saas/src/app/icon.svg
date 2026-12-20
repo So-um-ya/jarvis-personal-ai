@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <radialGradient id="jv-bg" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#2a1520"/>
+      <stop offset="0.62" stop-color="#161214"/>
+      <stop offset="1" stop-color="#0e0e0f"/>
+    </radialGradient>
+    <radialGradient id="jv-halo" cx="50%" cy="50%" r="50%">
+      <stop offset="0.35" stop-color="#ee5c9c" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#ee5c9c" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="jv-sphere" cx="46%" cy="44%" r="52%">
+      <stop offset="0" stop-color="#2b0a1c"/>
+      <stop offset="0.5" stop-color="#3d0f29"/>
+      <stop offset="0.74" stop-color="#8d2a62"/>
+      <stop offset="0.9" stop-color="#ef6aa9"/>
+      <stop offset="1" stop-color="#ffc2dd"/>
+    </radialGradient>
+    <clipPath id="jv-clip"><circle cx="32" cy="32" r="13"/></clipPath>
+  </defs>
+  <circle cx="32" cy="32" r="32" fill="url(#jv-bg)"/>
+  <circle cx="32" cy="32" r="31.5" fill="none" stroke="#ffffff" stroke-opacity="0.14" stroke-width="1"/>
+  <g fill="#ffffff">
+    <circle cx="12" cy="20" r="0.7" opacity="0.45"/>
+    <circle cx="50" cy="14" r="0.6" opacity="0.35"/>
+    <circle cx="54" cy="40" r="0.7" opacity="0.4"/>
+    <circle cx="17" cy="47" r="0.6" opacity="0.35"/>
+    <circle cx="40" cy="55" r="0.6" opacity="0.3"/>
+    <circle cx="24" cy="9" r="0.5" opacity="0.3"/>
+  </g>
+  <circle cx="32" cy="32" r="24" fill="url(#jv-halo)"/>
+  <circle cx="32" cy="32" r="13" fill="url(#jv-sphere)"/>
+  <g clip-path="url(#jv-clip)" fill="none" stroke="#d24a8d" stroke-opacity="0.55" stroke-width="0.8" stroke-linecap="round">
+    <path d="M22 27c3-2 5 1 8-1s4-4 7-2 4 1 6 0"/>
+    <path d="M21 34c2 1 4-2 7-1s3 3 6 2 5-3 9-1"/>
+    <path d="M25 40c2-1 4 1 6 0s3-3 6-2"/>
+    <path d="M27 21c1 3 4 3 5 6"/>
+  </g>
+  <g fill="none" stroke="#f5aecd" stroke-width="1.25" stroke-opacity="0.85">
+    <ellipse cx="32" cy="32" rx="24" ry="8.5" transform="rotate(-24 32 32)"/>
+    <ellipse cx="32" cy="32" rx="21" ry="6.5" transform="rotate(38 32 32)"/>
+  </g>
+  <ellipse cx="32" cy="32" rx="27" ry="1.6" transform="rotate(-52 32 32)" fill="none" stroke="#fbd0e3" stroke-opacity="0.75" stroke-width="0.9"/>
+</svg>
